@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T13:36:41Z",
+  "generated_at": "2026-12-05T19:31:53Z",
   "source_repo": "norocoral/nugget-y1",
   "source_fallback_repo": "",
   "mirror_repo": "y1-community/nugget-y1-mirror",
@@ -67,6 +67,338 @@
     }
   ],
   "releases": [
+    {
+      "tag": "y2-2.1.8-04",
+      "title": "Portable Flashing Package: (Y2) EXPERIMENTAL 2.1.8 04",
+      "source_title": "(Y2) EXPERIMENTAL 2.1.8 04",
+      "source_url": "https://github.com/norocoral/nugget-y1/releases/tag/y2-2.1.8-04",
+      "source_fallback_url": "",
+      "published_at": "2026-12-05T17:22:03Z",
+      "prerelease": true,
+      "source_notes": "Add logging by reborn",
+      "assets": [
+        {
+          "name": "rom_y2-windows.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "windows",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 264861217,
+          "sha256": "e82195a7ae295407954f38564a9eb7cb78236143de418f26ba9e1fd915740221",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2-windows.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2-windows.zip"
+        },
+        {
+          "name": "rom_y2-windows-legacy.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "windows-legacy",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 149954309,
+          "sha256": "4e8016235b199076e871700f2186656c5cbc2c557db9f3f056cb0eceb3b68d72",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2-windows-legacy.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2-windows-legacy.zip"
+        },
+        {
+          "name": "rom_y2-linux.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "linux",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 376798501,
+          "sha256": "a2a049282720ef69e93bd4c6834189c7ff73edc34a14ff8a5fd8e73cfa6b7631",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2-linux.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2-linux.zip"
+        },
+        {
+          "name": "rom_y2-linux-arm64.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "linux-arm64",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 201701571,
+          "sha256": "2f41cf7e707dd848a3ac951388e54bc679062cf221b6b16ecfc04dce54bceabb",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2-linux-arm64.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2-linux-arm64.zip"
+        },
+        {
+          "name": "rom_y2-linux-legacy.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "linux-legacy",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 148368638,
+          "sha256": "ca186c27fe7a59d20e6cf182cb0babb1b9a2fdb3c88057dd0de01476ec768876",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2-linux-legacy.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2-linux-legacy.zip"
+        },
+        {
+          "name": "rom_y2-macos.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "macos",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 184371263,
+          "sha256": "a2001d91cffa9abf1b348ee80cb6ace4d1a3316479b6b34d5a970e0c0993ee3a",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2-macos.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2-macos.zip"
+        }
+      ],
+      "original_assets": [
+        "rockbox_sdcard.zip",
+        "rom_y2.zip"
+      ],
+      "stats_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/stats.txt"
+    },
+    {
+      "tag": "y2-2.1.8-03",
+      "title": "Portable Flashing Package: (Y2) EXPERIMENTAL 2.1.8 03",
+      "source_title": "(Y2) EXPERIMENTAL 2.1.8 03",
+      "source_url": "https://github.com/norocoral/nugget-y1/releases/tag/y2-2.1.8-03",
+      "source_fallback_url": "",
+      "published_at": "2026-12-05T16:35:22Z",
+      "prerelease": true,
+      "source_notes": "Added logs ",
+      "assets": [
+        {
+          "name": "rom_y2-windows.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "windows",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 264781783,
+          "sha256": "e44ac4df95f7f1ddd7a584de839f6435380b9a4ccf3c4ae99c0c2fd2d6f4a322",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-03/rom_y2-windows.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/y2-2.1.8-03/rom_y2-windows.zip"
+        },
+        {
+          "name": "rom_y2-windows-legacy.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "windows-legacy",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 149874875,
+          "sha256": "eff9ff8a970836ac1d87a95fb85e9e26e677193f0b72b8708e7be62ef90b17ab",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-03/rom_y2-windows-legacy.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/y2-2.1.8-03/rom_y2-windows-legacy.zip"
+        },
+        {
+          "name": "rom_y2-linux.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "linux",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 376719067,
+          "sha256": "1259e352816edccf144640473108db80cf487c49b0c903b3e3556af123048ff4",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-03/rom_y2-linux.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/y2-2.1.8-03/rom_y2-linux.zip"
+        },
+        {
+          "name": "rom_y2-linux-arm64.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "linux-arm64",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 201622137,
+          "sha256": "49ff5e636a94d3e0c1df1b36726ad3a050a716893c2eac72c126148b1f88df8d",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-03/rom_y2-linux-arm64.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/y2-2.1.8-03/rom_y2-linux-arm64.zip"
+        },
+        {
+          "name": "rom_y2-linux-legacy.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "linux-legacy",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 148289204,
+          "sha256": "40fe8d07728ebdf08f610cdf34b32866e44b4da83cc1631ab28e9e9001eb93e9",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-03/rom_y2-linux-legacy.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/y2-2.1.8-03/rom_y2-linux-legacy.zip"
+        },
+        {
+          "name": "rom_y2-macos.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "macos",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 184291829,
+          "sha256": "aaf855c8f978545f1359f60c0ac6ab48554823804b7ee760b78d4d890c20712a",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-03/rom_y2-macos.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/y2-2.1.8-03/rom_y2-macos.zip"
+        }
+      ],
+      "original_assets": [
+        "rockbox_sdcard.zip",
+        "rom_y2.zip"
+      ],
+      "stats_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-03/stats.txt"
+    },
+    {
+      "tag": "y2-2.1.8-02",
+      "title": "Portable Flashing Package: (Y2) EXPERIMENTAL 2.1.8 02",
+      "source_title": "(Y2) EXPERIMENTAL 2.1.8 02",
+      "source_url": "https://github.com/norocoral/nugget-y1/releases/tag/y2-2.1.8-02",
+      "source_fallback_url": "",
+      "published_at": "2026-12-05T16:20:58Z",
+      "prerelease": true,
+      "source_notes": "Fix an issue where the software fails to launch.",
+      "assets": [
+        {
+          "name": "rom_y2-windows.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "windows",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 264781783,
+          "sha256": "03a06f9ca062e5730907c76843dbc1a9a0ac0e67a4bda2daeca168e79f78a2a7",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-02/rom_y2-windows.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/y2-2.1.8-02/rom_y2-windows.zip"
+        },
+        {
+          "name": "rom_y2-windows-legacy.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "windows-legacy",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 149874875,
+          "sha256": "6be4b11f86f82fd33f71fb63fd02dca58a64bc091659d91e90d0a8b4ee4d46c3",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-02/rom_y2-windows-legacy.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/y2-2.1.8-02/rom_y2-windows-legacy.zip"
+        },
+        {
+          "name": "rom_y2-linux.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "linux",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 376719067,
+          "sha256": "c44b61bad7d15cdaab1c0b7e048f44f044b2c245824241470c925ea2c6fa42bb",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-02/rom_y2-linux.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/y2-2.1.8-02/rom_y2-linux.zip"
+        },
+        {
+          "name": "rom_y2-linux-arm64.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "linux-arm64",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 201622137,
+          "sha256": "03fdf795b50e84ab13320d7790de91619099ab5270cbe7ce5976b4326af26ff9",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-02/rom_y2-linux-arm64.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/y2-2.1.8-02/rom_y2-linux-arm64.zip"
+        },
+        {
+          "name": "rom_y2-linux-legacy.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "linux-legacy",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 148289204,
+          "sha256": "d68806001ed694fb11677a9a3622bb73c50afbd97b3c90c64fc741a6793f201c",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-02/rom_y2-linux-legacy.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/y2-2.1.8-02/rom_y2-linux-legacy.zip"
+        },
+        {
+          "name": "rom_y2-macos.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "macos",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 184291829,
+          "sha256": "dc3cc9231fd84621abc19c842482ad0748d19546b98a4b6672d9f1b0205bdbb0",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-02/rom_y2-macos.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/y2-2.1.8-02/rom_y2-macos.zip"
+        }
+      ],
+      "original_assets": [
+        "rockbox_sdcard.zip",
+        "rom_y2.zip"
+      ],
+      "stats_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-02/stats.txt"
+    },
+    {
+      "tag": "y2-2.1.8-01",
+      "title": "Portable Flashing Package: (Y2) EXPERIMENTAL 2.1.8 01",
+      "source_title": "(Y2) EXPERIMENTAL 2.1.8 01",
+      "source_url": "https://github.com/norocoral/nugget-y1/releases/tag/y2-2.1.8-01",
+      "source_fallback_url": "",
+      "published_at": "2026-12-05T16:06:45Z",
+      "prerelease": true,
+      "source_notes": "fix a bug where the scanner can fail to locate exes",
+      "assets": [
+        {
+          "name": "rom_y2-windows.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "windows",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 264786808,
+          "sha256": "a9288e2e9df9a7e9ef3afb0decc58a0f66c60a6f6253580c4e41ca2a5644c233",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-windows.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-windows.zip"
+        },
+        {
+          "name": "rom_y2-windows-legacy.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "windows-legacy",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 149879900,
+          "sha256": "7a199f22d13b6acfc845d696376e273c911c0104d3b9e7921787816d1c33dc42",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-windows-legacy.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-windows-legacy.zip"
+        },
+        {
+          "name": "rom_y2-linux.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "linux",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 376724092,
+          "sha256": "d9517c6518ed244105b90578e02844e79aef397c01bf8c47ff694dbaf889003c",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-linux.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-linux.zip"
+        },
+        {
+          "name": "rom_y2-linux-arm64.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "linux-arm64",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 201627162,
+          "sha256": "70ae6e3bf2de1bb3923b713d419611799f67bf6466e99dfa11ed8ade8db1faae",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-linux-arm64.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-linux-arm64.zip"
+        },
+        {
+          "name": "rom_y2-linux-legacy.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "linux-legacy",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 148294229,
+          "sha256": "2d7e1c52ca42d990a64cb8eb314d1606e18b45d1f4079a27f4f1e8f8991add12",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-linux-legacy.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-linux-legacy.zip"
+        },
+        {
+          "name": "rom_y2-macos.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "macos",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 184296854,
+          "sha256": "a81f2deee498d688022f841096fba530137c25e5dbf3d4b621ea68aa3f9b0a8b",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-macos.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-macos.zip"
+        }
+      ],
+      "original_assets": [
+        "rockbox_sdcard.zip",
+        "rom_y2.zip"
+      ],
+      "stats_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/stats.txt"
+    },
     {
       "tag": "y2-2.1.8",
       "title": "Portable Flashing Package: (Y2) EXPERIMENTAL 2.1.8",
