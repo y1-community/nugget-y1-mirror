@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-12T19:55:15Z",
+  "generated_at": "2026-12-14T15:49:00Z",
   "source_repo": "norocoral/nugget-y1",
   "source_fallback_repo": "",
   "mirror_repo": "y1-community/nugget-y1-mirror",
@@ -67,6 +67,93 @@
     }
   ],
   "releases": [
+    {
+      "tag": "2.1.8.5",
+      "title": "Portable Flashing Package: 2.1.8.5",
+      "source_title": "2.1.8.5",
+      "source_url": "https://github.com/norocoral/nugget-y1/releases/tag/2.1.8.5",
+      "source_fallback_url": "",
+      "published_at": "2026-12-14T07:59:03Z",
+      "prerelease": false,
+      "source_notes": "**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.4.2...2.1.8.5\r\n\r\n- add browser\r\n- add applets\r\n- fix wifi",
+      "assets": [
+        {
+          "name": "rom-windows.zip",
+          "source_asset": "rom.zip",
+          "platform": "windows",
+          "model": "Y1",
+          "type": "Type A",
+          "size": 195970805,
+          "sha256": "044254f19771bab0577982c7d9df8df636b3de1ea12285aabf2fd6efd5b88184",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5/rom-windows.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.5/rom-windows.zip"
+        },
+        {
+          "name": "rom-windows-legacy.zip",
+          "source_asset": "rom.zip",
+          "platform": "windows-legacy",
+          "model": "Y1",
+          "type": "Type A",
+          "size": 81063899,
+          "sha256": "049ae6c83abf6037b48a0e8a7f36b7c1b4e3bd34efe3f1c524bbeb145d493db2",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5/rom-windows-legacy.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.5/rom-windows-legacy.zip"
+        },
+        {
+          "name": "rom-linux.zip",
+          "source_asset": "rom.zip",
+          "platform": "linux",
+          "model": "Y1",
+          "type": "Type A",
+          "size": 307908089,
+          "sha256": "16dbb607356806a240e27eff86fafa578fbca28d7e5eb5ac93d25733f1412a48",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5/rom-linux.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.5/rom-linux.zip"
+        },
+        {
+          "name": "rom-linux-arm64.zip",
+          "source_asset": "rom.zip",
+          "platform": "linux-arm64",
+          "model": "Y1",
+          "type": "Type A",
+          "size": 132811159,
+          "sha256": "eaea84f16d6bbb54369152143dcf0b617b4442144be8b0076de30fa125cc30be",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5/rom-linux-arm64.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.5/rom-linux-arm64.zip"
+        },
+        {
+          "name": "rom-linux-legacy.zip",
+          "source_asset": "rom.zip",
+          "platform": "linux-legacy",
+          "model": "Y1",
+          "type": "Type A",
+          "size": 79478232,
+          "sha256": "d0c63c1d8c0f97ef964a98657d417a2f4d41a4ee4cffc2ed160d0983575fb1e1",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5/rom-linux-legacy.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.5/rom-linux-legacy.zip"
+        },
+        {
+          "name": "rom-macos.zip",
+          "source_asset": "rom.zip",
+          "platform": "macos",
+          "model": "Y1",
+          "type": "Type A",
+          "size": 115480890,
+          "sha256": "fa2fa7cdbd1a08f770ee699fc8104d7326e9b6ba67670ca108a4c5304d070831",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5/rom-macos.zip",
+          "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.5/rom-macos.zip"
+        }
+      ],
+      "original_assets": [
+        "boot_nugget.img",
+        "liby1-sdk.zip",
+        "logo.bin",
+        "rockbox_sdcard.zip",
+        "rom.zip",
+        "sha256sums.txt"
+      ],
+      "stats_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5/stats.txt"
+    },
     {
       "tag": "2.1.8.4.2",
       "title": "Portable Flashing Package: 2.1.8.4.2",
