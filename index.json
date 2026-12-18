@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T18:33:49Z",
+  "generated_at": "2026-12-18T10:12:07Z",
   "source_repo": "norocoral/nugget-y1",
   "source_fallback_repo": "",
   "mirror_repo": "y1-community/nugget-y1-mirror",
@@ -84,7 +84,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 195971341,
-          "sha256": "382fb157ce62cf3965a2a10869950b01b6632e706c522fa5c16e53520065b3fc",
+          "sha256": "ddae6f73798949ae607586c98c4a3361bc1eaa199f53e670212af2b64dd66411",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/rom-windows.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.6/rom-windows.zip"
         },
@@ -95,7 +95,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 81064435,
-          "sha256": "6e2d6f4ff25bfe8782bb36364517dd67d4331d4a7a152847370eeb6ddfcfb560",
+          "sha256": "ba20bcd45e4d6c322178786c2c58df6283eebfa758047472b17f527e78bf1118",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/rom-windows-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.6/rom-windows-legacy.zip"
         },
@@ -106,7 +106,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 307908625,
-          "sha256": "91e0b45dd0d49a54623a86619f7c30ebe09680727aa04abd99cdb63fcd4c7140",
+          "sha256": "e5f42701fb93597faad1e567c163651745a67431eda2de1e8d63d1a3640f6fd4",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/rom-linux.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.6/rom-linux.zip"
         },
@@ -117,7 +117,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 132811695,
-          "sha256": "22061a2fb074b8972b6b97836576d25044cd56f2b04c69e2e1d97cf4e6333aa3",
+          "sha256": "5b532349c5f62af174611e704872094e00e0c57a0ea34936fe240b2c8e7480af",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/rom-linux-arm64.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.6/rom-linux-arm64.zip"
         },
@@ -128,7 +128,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 79478764,
-          "sha256": "7fa9f3b6ba68f410c0f1d86dcbb1e13ef50f67818c0832a7581149195df28b82",
+          "sha256": "b5dc316aab166e8c0de7ab0935e599f6a59737ceaa94d5341180b2a0c782488b",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/rom-linux-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.6/rom-linux-legacy.zip"
         },
@@ -139,7 +139,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 115481426,
-          "sha256": "845c32bca71a3e3f500134302ae8d427a4251857448e13ddbe28d573a3bc5ab7",
+          "sha256": "c80572eeb57090f33599000cc58c5b954630eb6d6cc79319286076427caa95c6",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/rom-macos.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.6/rom-macos.zip"
         }
@@ -148,9 +148,7 @@
         "boot_nugget.img",
         "liby1-sdk.zip",
         "logo.bin",
-        "rockbox_sdcard.zip",
-        "rom.zip",
-        "sha256sums.txt"
+        "rom.zip"
       ],
       "stats_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/stats.txt"
     },
@@ -171,7 +169,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 195970334,
-          "sha256": "f9858ba7017a209ca644c75d68f0d7ca371378411a3184d2a48339d780a7fa2d",
+          "sha256": "fc60413d56d2fde0cb0aa070d0460e1c7c6ee3464a94f7b98959bc6d97ef6f44",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5.2/rom-windows.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.5.2/rom-windows.zip"
         },
@@ -182,7 +180,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 81063434,
-          "sha256": "ad74e477928680c7f0412d461e164f0022441712943e5c040380b6ea913bebf8",
+          "sha256": "56ef1e6fed05778f1c74a0aaa5d22a9d43cd936ae888b2511b9706f06eca3056",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5.2/rom-windows-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.5.2/rom-windows-legacy.zip"
         },
@@ -193,7 +191,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 307907618,
-          "sha256": "e556991035c7bd09672c10be25b7e950132a40acb59fd2c759e07e2026b8eda5",
+          "sha256": "3fd27d2b032619efc03140af5b8210bf762e5c2173a2a18e40da381c6a16565e",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5.2/rom-linux.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.5.2/rom-linux.zip"
         },
@@ -204,7 +202,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 132810688,
-          "sha256": "19b6f56eb367a5bd113edecd1614459a425dcd55811f209ea8d7f045bf523fd0",
+          "sha256": "1b64fb06a8edfa4cfa8323c8fd36062f3fdcecbdfd427e34c6846bf03e5e0358",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5.2/rom-linux-arm64.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.5.2/rom-linux-arm64.zip"
         },
@@ -215,7 +213,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 79477765,
-          "sha256": "4be0bb07aca2d186650f11365e22f50849f09f29fcf31dc833c2c8977d805fe5",
+          "sha256": "3712038c983675bee4a7d3be0ad7b98ea62dea1d9eb083a78a726491f0bbc13f",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5.2/rom-linux-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.5.2/rom-linux-legacy.zip"
         },
@@ -226,7 +224,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 115480418,
-          "sha256": "a95cfe22213e937a713321c483cb697efe050807e6c6cb608b771e2a937c73be",
+          "sha256": "aa963482e26f2817c777b25e9a77cda7e3829e945de8cf68e6531a39b03349fb",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5.2/rom-macos.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.5.2/rom-macos.zip"
         }
@@ -235,9 +233,7 @@
         "boot_nugget.img",
         "liby1-sdk.zip",
         "logo.bin",
-        "rockbox_sdcard.zip",
-        "rom.zip",
-        "sha256sums.txt"
+        "rom.zip"
       ],
       "stats_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5.2/stats.txt"
     },
@@ -258,7 +254,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 195970509,
-          "sha256": "25dee969801cfeceba848a4452b11cace0c0938f4a23ac762c1044c43264650c",
+          "sha256": "48510b1542f77d6a7e14e080bd539997335623b24ae8df94cabd1af294378e08",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5.1/rom-windows.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.5.1/rom-windows.zip"
         },
@@ -269,7 +265,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 81063609,
-          "sha256": "639142c23ef93a3f6d3eb1c102c210407a67b22af5136aa75261b8692862ef78",
+          "sha256": "d28fa3b32ac4c734a14e1cb65f9155d8fb0644346cf4f2021badbb721f2030b5",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5.1/rom-windows-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.5.1/rom-windows-legacy.zip"
         },
@@ -280,7 +276,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 307907793,
-          "sha256": "7fa17b016f9de270011821cfb512b4af7fc107e102bf825898ef60938a49c68d",
+          "sha256": "ecfedf561bbf621a7b25d3c236577c1694cb5b66e123293aed5ff023b61e9a07",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5.1/rom-linux.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.5.1/rom-linux.zip"
         },
@@ -291,7 +287,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 132810863,
-          "sha256": "c5b5b261faa1fa3f2fe8c750f31fdc4aa259b2447c73cf276867cab680af809b",
+          "sha256": "d32b5148ea456eb42909f6af5c9e0d49580062cca43f75cf404512913bf94c4e",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5.1/rom-linux-arm64.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.5.1/rom-linux-arm64.zip"
         },
@@ -302,7 +298,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 79477940,
-          "sha256": "2ef82099fe452766280178ad6e9c245aa5c952664dd939c231bb86a5fdb3fd49",
+          "sha256": "af3aca01632c6e13e77b3cbbbd4d88ed00f434dca45233bc5b4566f57e4312e7",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5.1/rom-linux-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.5.1/rom-linux-legacy.zip"
         },
@@ -313,7 +309,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 115480595,
-          "sha256": "5eeba0a003dc1c99e55e322719fba202a7baa80f58a3961b382402acf3d66ccc",
+          "sha256": "37e18ebaa1f84c6a41b0dcd39d92e210fa42da9ddb1171b40a122a9643781046",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5.1/rom-macos.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.5.1/rom-macos.zip"
         }
@@ -322,9 +318,7 @@
         "boot_nugget.img",
         "liby1-sdk.zip",
         "logo.bin",
-        "rockbox_sdcard.zip",
-        "rom.zip",
-        "sha256sums.txt"
+        "rom.zip"
       ],
       "stats_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5.1/stats.txt"
     },
@@ -345,7 +339,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 195970805,
-          "sha256": "044254f19771bab0577982c7d9df8df636b3de1ea12285aabf2fd6efd5b88184",
+          "sha256": "dd07f6b94da275be274bc9608879a4afc9deeae2a7e21fc3d92445a71df42f6f",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5/rom-windows.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.5/rom-windows.zip"
         },
@@ -356,7 +350,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 81063899,
-          "sha256": "049ae6c83abf6037b48a0e8a7f36b7c1b4e3bd34efe3f1c524bbeb145d493db2",
+          "sha256": "f6d2fa3156332f7441d034967f8b266bc67e60790d96e476eca30d676382523b",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5/rom-windows-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.5/rom-windows-legacy.zip"
         },
@@ -367,7 +361,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 307908089,
-          "sha256": "16dbb607356806a240e27eff86fafa578fbca28d7e5eb5ac93d25733f1412a48",
+          "sha256": "ec42d2660f6c18123f5636b2280dbc3558ce97404938c338a492c274f35acbf7",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5/rom-linux.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.5/rom-linux.zip"
         },
@@ -378,7 +372,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 132811159,
-          "sha256": "eaea84f16d6bbb54369152143dcf0b617b4442144be8b0076de30fa125cc30be",
+          "sha256": "6021a077093cf1346e65f678b52a3bf8d10b43f24191a1ed7e2d17e2bb29bb82",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5/rom-linux-arm64.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.5/rom-linux-arm64.zip"
         },
@@ -389,7 +383,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 79478232,
-          "sha256": "d0c63c1d8c0f97ef964a98657d417a2f4d41a4ee4cffc2ed160d0983575fb1e1",
+          "sha256": "4610b2bbcc8766de48b475957611fbfa4cbec3f4772451bac932f53c8471ac01",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5/rom-linux-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.5/rom-linux-legacy.zip"
         },
@@ -400,7 +394,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 115480890,
-          "sha256": "fa2fa7cdbd1a08f770ee699fc8104d7326e9b6ba67670ca108a4c5304d070831",
+          "sha256": "8c2b377528e079a46bc4e150873956583d0ab2e350ac43a9368bcd4ab99a6c4b",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5/rom-macos.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.5/rom-macos.zip"
         }
@@ -409,9 +403,7 @@
         "boot_nugget.img",
         "liby1-sdk.zip",
         "logo.bin",
-        "rockbox_sdcard.zip",
-        "rom.zip",
-        "sha256sums.txt"
+        "rom.zip"
       ],
       "stats_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5/stats.txt"
     },
@@ -432,7 +424,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 195971009,
-          "sha256": "333b240f6f16345a223167833dc45ab4e691867807735ac19e8e37beb156a348",
+          "sha256": "6543bfe9c0dbbd0c11d9f1c8696b8226cbf9f65edc40696a4ab7cfbde0a21265",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.2/rom-windows.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.4.2/rom-windows.zip"
         },
@@ -443,7 +435,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 81064109,
-          "sha256": "62b773c0f1bcf00d4c99717fbcda9954e4390f586269c7215c8ae56bf84e2ba9",
+          "sha256": "46dc7dbe425d53c4e98f43491f00dfa79ec3010106e09393e3cd0179bf8487b6",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.2/rom-windows-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.4.2/rom-windows-legacy.zip"
         },
@@ -454,7 +446,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 307908293,
-          "sha256": "423da5c37dc3d4ef49ea296d8e730fcddaa09cc6466dcc6058707aa13f89724f",
+          "sha256": "074e77b24cee912e12f01c6fdd8cff40d5d05ecd8a05bf20518a8bb02a9831dd",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.2/rom-linux.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.4.2/rom-linux.zip"
         },
@@ -465,7 +457,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 132811363,
-          "sha256": "263943a466b821f89d5aa34368835959b12523b8c312cf4a72ed3dc7dbe3b4fa",
+          "sha256": "9e7bf68d9ff07f802892c924348d9ff135c860c9c45118ddf0d9f9bd573977bc",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.2/rom-linux-arm64.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.4.2/rom-linux-arm64.zip"
         },
@@ -476,7 +468,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 79478440,
-          "sha256": "62163f2f3780bc948bb3678142ce6829bb48f7f608af70cc571ebaee7ab864b6",
+          "sha256": "dae65d6aa4f130a11b4746a4e2359218cb07d9a972f8d887a63f51ac2fff2bb4",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.2/rom-linux-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.4.2/rom-linux-legacy.zip"
         },
@@ -487,7 +479,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 115481094,
-          "sha256": "0bf7580de156abfbdfa991c8be33041ad2df967ec274b18e580cac2f346c5249",
+          "sha256": "41f0a763b3fcfd0525faabf0023546abbc976885d0341665dd5bc8e420d2bd63",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.2/rom-macos.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.4.2/rom-macos.zip"
         }
@@ -496,9 +488,7 @@
         "boot_nugget.img",
         "liby1-sdk.zip",
         "logo.bin",
-        "rockbox_sdcard.zip",
-        "rom.zip",
-        "sha256sums.txt"
+        "rom.zip"
       ],
       "stats_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.2/stats.txt"
     },
@@ -519,7 +509,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 195970651,
-          "sha256": "bb73b12f9c85b64acf6d187f2a91d50fc3e9fd036ba034698b16e43071c32944",
+          "sha256": "bd6d52423308984581d10068de6e263afeba6f4ed95f231b7eac58e25ae80cd3",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/rom-windows.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.4.1/rom-windows.zip"
         },
@@ -530,7 +520,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 81063753,
-          "sha256": "ac379055c7d4c5fd77df10b8305cfea99998792af768e36df44fa03530e985ca",
+          "sha256": "d6a775a4b2da0fa480c5075852793c2661e700ef4e555dfc72e197dffb781ec2",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/rom-windows-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.4.1/rom-windows-legacy.zip"
         },
@@ -541,7 +531,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 307907935,
-          "sha256": "033d319482dfa66497261c91c611350f6741b412da08243de834ec69d1b59d5c",
+          "sha256": "23652b59fb6b588f9be73cd6b5dc7a857bf82c961078aa77cfa213275019d3fb",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/rom-linux.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.4.1/rom-linux.zip"
         },
@@ -552,7 +542,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 132811005,
-          "sha256": "c67653682aa11a5f9d1b7206b80001cc68f0d0fc29f08b652d240c499aa73af6",
+          "sha256": "b6b81390c6044f17a2cc0695dab0c4ea02fc9fb3160c0f1d99b47d963dc87f57",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/rom-linux-arm64.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.4.1/rom-linux-arm64.zip"
         },
@@ -563,7 +553,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 79478082,
-          "sha256": "7e81472331f48dfb09f9563a3264ca6ee0d45fe71a28df70cbb5d80cce75830f",
+          "sha256": "0a39a2e65f1aaf8b5b9c8ff27258edbf1a88468f6d25ad7c3478fc4fc450de40",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/rom-linux-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.4.1/rom-linux-legacy.zip"
         },
@@ -574,7 +564,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 115480737,
-          "sha256": "e70cd773a6d1b17cb8115f35b5a94b8902159f6e41a01a5f387b06772b1b23f9",
+          "sha256": "932ad4e6f8d7bbc3e1c6e624bc5762ef8de2bbca4c9d982cf69424b27e0d41e4",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/rom-macos.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.4.1/rom-macos.zip"
         }
@@ -583,7 +573,6 @@
         "boot_nugget.img",
         "liby1-sdk.zip",
         "logo.bin",
-        "rockbox_sdcard.zip",
         "rom.zip",
         "sha256sums.txt"
       ],
@@ -606,7 +595,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 195969494,
-          "sha256": "a6a6107c69b5828e468eaf12b836423a8b2567fcfbee44014e89ef30aed0fc98",
+          "sha256": "33a60fe95877a1ec531d3fe98f556eff7e03e2cec7c89f1f2c62fc55088bb810",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/rom-windows.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.4/rom-windows.zip"
         },
@@ -617,7 +606,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 81062588,
-          "sha256": "536eb0a76bf4aec37eb202105be727c822d61a4fd8a1eff6d4346ee3dd595e92",
+          "sha256": "0ac0274529fb1e32d30cc03eb8afe03716cf995185185be45a5545684fae6d2a",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/rom-windows-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.4/rom-windows-legacy.zip"
         },
@@ -628,7 +617,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 307906778,
-          "sha256": "61ac63fabcfd80cb9bc56029c921b6a5966bb1e03454b57c57f8fcf4db914491",
+          "sha256": "779cabd44588d0888fe52de3e421368f44c9f148d0ee3ce7e34ed87f5c5614e4",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/rom-linux.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.4/rom-linux.zip"
         },
@@ -639,7 +628,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 132809848,
-          "sha256": "a2f9fb058ca3e47ca7e1eca2e781aa3e8ec05451386382ea86a78277507517fd",
+          "sha256": "0798ab50a965daa57b7244fc87ba472c236111379d7125063fae4c25e36d815e",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/rom-linux-arm64.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.4/rom-linux-arm64.zip"
         },
@@ -650,7 +639,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 79476917,
-          "sha256": "aa7c68a3e29c40fdb573b8aa0f47244fb4b33484b96a16e90690c8cf0363dd5e",
+          "sha256": "ea4e1dba8524fb41cc951b3ee3b92d7e51923d4a6b0906a4b52fbe3fcdee405f",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/rom-linux-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.4/rom-linux-legacy.zip"
         },
@@ -661,7 +650,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 115479578,
-          "sha256": "5dcf2d599617124ef52df2aea06be593eac2d821195d8993cd7d91f94e2300a5",
+          "sha256": "1e6597f37d5755fafc90065ceb7b58ee9ff6ab6b443236f1f8a0f20331c4242a",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/rom-macos.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.4/rom-macos.zip"
         }
@@ -670,7 +659,6 @@
         "boot_nugget.img",
         "liby1-sdk.zip",
         "logo.bin",
-        "rockbox_sdcard.zip",
         "rom.zip",
         "sha256sums.txt"
       ],
@@ -693,7 +681,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 195900478,
-          "sha256": "a79061b096aabcc8fb424df554d2017e46af4ace213877497634f73a3963c74b",
+          "sha256": "a8cdd8210cd074de465811b1043793997fcec693ba56ae5e3d2feb96845b9945",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom-windows.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.3/rom-windows.zip"
         },
@@ -704,7 +692,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 80993572,
-          "sha256": "5ba00865d26c02492d1210960ea635ae3b40f5c1cb10ec3137a6f716ea07797d",
+          "sha256": "3b61413d16eb0569873079014d7719b849ab4922809fc3342f1fb780c1db7c77",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom-windows-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.3/rom-windows-legacy.zip"
         },
@@ -715,7 +703,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 307837762,
-          "sha256": "628ba04e726eddc3bd1a18424698331356cce224010c24511b1d5249a3bf9f88",
+          "sha256": "f2827010fe9c5c4628f7158fc93eec71984307a7855cf2165f26d14d7cc85e33",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom-linux.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.3/rom-linux.zip"
         },
@@ -726,7 +714,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 132740832,
-          "sha256": "18739a7ba06da8556a838ca34baf73e684bef6ae1a5e9d850e5b77285a5cc9e8",
+          "sha256": "99f3de90cffbf56da3c143bd7967dd1d253da1d8c5a4de7a56f82796d7fb897f",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom-linux-arm64.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.3/rom-linux-arm64.zip"
         },
@@ -737,7 +725,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 79407901,
-          "sha256": "44d25a03320854fbfc8e3c23fffb9594a74c979565345cb9aef6bce4a2dd1088",
+          "sha256": "f01f4ea01fbd2e3a34404ea42f600c7c7436661491414977745f9d515aa56c95",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom-linux-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.3/rom-linux-legacy.zip"
         },
@@ -748,7 +736,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 115410562,
-          "sha256": "f26d36e74a77dd77e574082d7c20e2498d3c665b36929f2c2c1530b4f67f3276",
+          "sha256": "2ba2df8ead8fecc7868804e370ed2dea470e3720d06394a54340b25e7fa36b6f",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom-macos.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.3/rom-macos.zip"
         }
@@ -757,7 +745,6 @@
         "boot_nugget.img",
         "liby1-sdk.zip",
         "logo.bin",
-        "rockbox_sdcard.zip",
         "rom.zip",
         "sha256sums.txt"
       ],
@@ -780,7 +767,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 196014613,
-          "sha256": "5f228510e03b520ea40b39d0c716b09718c5f9c4271277a12f540bd4dbfbec4c",
+          "sha256": "a459f7ca77e0da2a63b2298fbfcb99e20924dca22f8df377f2b26057e1cbe223",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.2/rom-windows.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.2/rom-windows.zip"
         },
@@ -791,7 +778,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 81107707,
-          "sha256": "3d5792e99e597939f7b622e3228f92d5f25508a2c50f2415600a4d4b01b34541",
+          "sha256": "c21422d85e837b7a8ddb7a1861f8e3f6b52efb117ec8d122832762de39d15e09",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.2/rom-windows-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.2/rom-windows-legacy.zip"
         },
@@ -802,7 +789,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 307951897,
-          "sha256": "45c0ba6def92a66842cedbb0097666272b0c638775d4c5a544038f2f646d3575",
+          "sha256": "acbebb19059599a03461314499b9400f0a23e313d711605fa6d6fc7339f98ded",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.2/rom-linux.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.2/rom-linux.zip"
         },
@@ -813,7 +800,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 132854967,
-          "sha256": "5c0d5705e1f531ebf048acefabc64df1904607a59594e167c54a9e05e9b8b0a9",
+          "sha256": "9ab4289b5ef1cf26b11a7c320292d8b36246910008d831ce0e747cd0f636de35",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.2/rom-linux-arm64.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.2/rom-linux-arm64.zip"
         },
@@ -824,7 +811,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 79522036,
-          "sha256": "175e1a44a5dc2aa097285aadd31e133ced81b5b4266447e70713fab0fed2d34b",
+          "sha256": "9c1f39ddb07f470a7b4aaf3db0f2fa8d0ad7dd3eecff478ce370bfcf05ddf5fd",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.2/rom-linux-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.2/rom-linux-legacy.zip"
         },
@@ -835,7 +822,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 115524698,
-          "sha256": "a2bc9a2ef06270fc033dd6c89225080fc3712bfb62dcab3c5ed90267e21b198c",
+          "sha256": "de0ee1fb92151beaffcfc170fba09107c729873f00581bbe0c143f496669d460",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.2/rom-macos.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.2/rom-macos.zip"
         }
@@ -844,7 +831,6 @@
         "boot_nugget.img",
         "liby1-sdk.zip",
         "logo.bin",
-        "rockbox_sdcard.zip",
         "rom.zip",
         "sha256sums.txt"
       ],
@@ -867,7 +853,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 196014246,
-          "sha256": "84e184819e74a4edb6dca887f846427117fcb98f2cc916598857d209e82a5278",
+          "sha256": "ace9a54d3fcbed4b9c0cc87e0061d22f88a78e3728e5b62ed461148b24ca6ff2",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8/rom-windows.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8/rom-windows.zip"
         },
@@ -878,7 +864,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 81107334,
-          "sha256": "4c382eb6e5ad5fe845d6549eb110645d8a3c475770d1783b2e8ee5e241c6d759",
+          "sha256": "7641cda8de0747095d52aa75dde0757d16f079fef4267d0b4c2cb7eb632bbe09",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8/rom-windows-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8/rom-windows-legacy.zip"
         },
@@ -889,7 +875,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 307951530,
-          "sha256": "5dbc24035f8c0f9e8c1e7a9c85a06ef416da3fdcb0b02b95acf65ba9c887a3da",
+          "sha256": "cd2f6d1bf655ab1c734788c4b3357834781ebfb1a67681e703b73360b8454611",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8/rom-linux.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8/rom-linux.zip"
         },
@@ -900,7 +886,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 132854600,
-          "sha256": "e9b3cd9ff54ca64eff9e483ab468957142adee167f8496981a95b581fbb3907f",
+          "sha256": "c9da72a60f3563cbf2ee7d944b92b196967cd43098591e8158c0c691a911bd17",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8/rom-linux-arm64.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8/rom-linux-arm64.zip"
         },
@@ -911,7 +897,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 79521665,
-          "sha256": "f26a67411c4cb92f486377dcae77a570f8fb26e6451bdccb203cd111d85397c0",
+          "sha256": "21b73a50bd1fca687cfeacd3d7bb99b50a288e70a0b51d380d4f96842e408432",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8/rom-linux-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8/rom-linux-legacy.zip"
         },
@@ -922,7 +908,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 115524331,
-          "sha256": "a55314aa81fcbe7c4a75a355291a0cbbc483f570674e6275ab7a3917c6fe4ff2",
+          "sha256": "540525e5c73d79f050c307ddf93b3a4cb3a39d5563c6b412b7662c1439dbb603",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8/rom-macos.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8/rom-macos.zip"
         }
@@ -931,7 +917,6 @@
         "boot_nugget.img",
         "liby1-sdk.zip",
         "logo.bin",
-        "rockbox_sdcard.zip",
         "rom.zip",
         "sha256sums.txt"
       ],
@@ -1369,7 +1354,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 196014025,
-          "sha256": "7dcba63ca7f0c104a97eb76e2c07a83b98103f0adc651a7ba6386d277ea999b3",
+          "sha256": "ee2a341271f159eba51ca0d92762a1110d6255a12eb45e8d00f429c73bce6cbf",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-windows.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.7.3/rom-windows.zip"
         },
@@ -1380,7 +1365,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 81107119,
-          "sha256": "7a410dc3adf65a5153c35badd9d24ed34c71bc465a613cd00b62f674e85a51cb",
+          "sha256": "02a355dfa10de8823e7f76e6788ff3cfd677aa241308f228aed08b721b58c043",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-windows-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.7.3/rom-windows-legacy.zip"
         },
@@ -1391,7 +1376,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 307951309,
-          "sha256": "f883fb7f19c2554ae12332164d835625749aadc6c8de181cdf2cb5ccf23355d3",
+          "sha256": "339687b8aad47580973df2a71625c1a49d9b4a09386710a0be45eb83d02f9b4c",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-linux.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.7.3/rom-linux.zip"
         },
@@ -1402,7 +1387,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 132854379,
-          "sha256": "2a0c0b4303db4de8ac5596033506d1daff5a24258b1d959a9089a315bb6c3c59",
+          "sha256": "37a6e5be3c61d529261fd2ab076fcecf5afd6ea9a2c96c123499d1c4b62422a9",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-linux-arm64.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.7.3/rom-linux-arm64.zip"
         },
@@ -1413,7 +1398,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 79521448,
-          "sha256": "b3327c0b98a31d1f4122334571af29646d7db8f1d2b5123dec885e411db11e7f",
+          "sha256": "6e4b01c7580845df9bd0dc7b8b8610c170998e4e5bf91ba5356146af15835938",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-linux-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.7.3/rom-linux-legacy.zip"
         },
@@ -1424,7 +1409,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 115524109,
-          "sha256": "4c7ba691f358da9ed17140977f804ff54151ff8d2ae3e2ef1cbace805d98e479",
+          "sha256": "1bca1acda5b93b9aad0dc02a0595a51eb38decef9a24428bbdbfcc5cce85aee0",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-macos.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.7.3/rom-macos.zip"
         }
@@ -1433,7 +1418,6 @@
         "boot_nugget.img",
         "liby1-sdk.zip",
         "logo.bin",
-        "rockbox_sdcard.zip",
         "rom.zip",
         "sha256sums.txt",
         "VERSION.txt"
@@ -1457,7 +1441,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 196014982,
-          "sha256": "5a2cc1b94deafa911a304d388028ee0c161e9fb9ab4e69f9ff6db5e2eb773744",
+          "sha256": "25ccc6f324a60cd7935b8e42c0138228aee17f1d7677505fb46e27b754fb4705",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rom-windows.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.7.2/rom-windows.zip"
         },
@@ -1468,7 +1452,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 81108076,
-          "sha256": "339a2c78ae904285c43e509d605f0c3fc7c2c51df5026270e9ebf4cb64076d1f",
+          "sha256": "7a6cc49b9b98826d94bf279c9c7b9dd4c48269a59974b747af856cc009d0465d",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rom-windows-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.7.2/rom-windows-legacy.zip"
         },
@@ -1479,7 +1463,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 307952266,
-          "sha256": "85eb8fbeee4e16425b52bf3da48000a63bbcab56a89efadd38b6ff733240117f",
+          "sha256": "f67ac4d1c895b6f4c2567a6e193698cda17cab7b09fe485f41ea9dfbee118998",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rom-linux.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.7.2/rom-linux.zip"
         },
@@ -1490,7 +1474,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 132855336,
-          "sha256": "8b63e99087bcaefd5edb0554ce6d4564d420d5fb9fd948f565f70cdd7f1dff96",
+          "sha256": "6cf7010afce89892717196c145c8e4b663556fd46db7eb0708011c9263aa9b35",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rom-linux-arm64.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.7.2/rom-linux-arm64.zip"
         },
@@ -1501,7 +1485,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 79522405,
-          "sha256": "6135b0df5e1ef7ffbfb4c178994f2a7a51c595e279b29e6562759fbbd571a7f3",
+          "sha256": "06aeb8ba387100778b9b1f1af5b3962d5bae40c6ed9436dce1dea6cc6b51aa70",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rom-linux-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.7.2/rom-linux-legacy.zip"
         },
@@ -1512,7 +1496,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 115525068,
-          "sha256": "55ebdbbe93b7777122476aeab6645bd264636ce3978e956f6aa4a55a829a5032",
+          "sha256": "fde46df2656973901bb7374ad0650b85b50ed68e2a7f902eec982dfce0374f98",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rom-macos.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.7.2/rom-macos.zip"
         }
@@ -1521,7 +1505,6 @@
         "boot_nugget.img",
         "liby1-sdk.zip",
         "logo.bin",
-        "rockbox_sdcard.zip",
         "rom.zip",
         "sha256sums.txt"
       ],
@@ -1544,7 +1527,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 196014389,
-          "sha256": "fefbe5d78a6ecbe12f713a17455336061847d403e24e8e3fed23112e0a68cfb0",
+          "sha256": "339537ccdb6537a2fe47148aa94fd925421e945278dcab0f59653f8b32950b94",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-windows.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.7/rom-windows.zip"
         },
@@ -1555,7 +1538,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 81107477,
-          "sha256": "ec5da3fe58e26afa935fdea4ee1150632873acd4f97bfae35fe0bc6148304c1d",
+          "sha256": "944f7cf06c73f270587c6c4e8e84659fd9bd14b77bc6ecb13588c46fba438bc6",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-windows-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.7/rom-windows-legacy.zip"
         },
@@ -1566,7 +1549,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 307951673,
-          "sha256": "e29833510b6a71adb1e79b10f1a7303dbeb21eba27467f0db8227c3c58c2ab55",
+          "sha256": "a16d453d5e09e95b814b4032d71b10694d97c6c177fb413a45b3f807c717ba91",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-linux.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.7/rom-linux.zip"
         },
@@ -1577,7 +1560,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 132854743,
-          "sha256": "da27714b3eb8a33ce99c3ad6a710799c59242bf524a9089d960448f4539397a4",
+          "sha256": "de104d13d6c3b7e681db93cda25336d8f0883a94256ac43400d4a59f5666761e",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-linux-arm64.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.7/rom-linux-arm64.zip"
         },
@@ -1588,7 +1571,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 79521808,
-          "sha256": "54070f6567f358579e506478b05034dad34f0424c783c285fc7709185c4508b5",
+          "sha256": "8688c1ff893d43dfe8699a75b6429f7ed6b05b8776895e8ec11b632c231ba40c",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-linux-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.7/rom-linux-legacy.zip"
         },
@@ -1599,7 +1582,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 115524474,
-          "sha256": "05e085ea034605026a918233692f5f322d56fd6e0c237da9621b1d77af9c5693",
+          "sha256": "d7abf6c66c30eba383a5fa8301588e6b78e6e27cefd7c6652844400f877a3bdc",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-macos.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.7/rom-macos.zip"
         }
@@ -1608,7 +1591,6 @@
         "boot_nugget.img",
         "liby1-sdk.zip",
         "logo.bin",
-        "rockbox_sdcard.zip",
         "rom.zip",
         "sha256sums.txt"
       ],
@@ -1631,7 +1613,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 196014457,
-          "sha256": "8595cd872e2d502335bf111a7a74ab4c0bfee8c8d2992682d7b6006efc7470f4",
+          "sha256": "7c286e621ad8f6da119dc7c6441f284c5a2fe40b64dab0be5571d97fcd1ea5b7",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/rom-windows.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.6.1/rom-windows.zip"
         },
@@ -1642,7 +1624,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 81107551,
-          "sha256": "4763a6ca130d700c76d5ae8842d9caa873ec6d4b20a1c7927087ecc456698a9d",
+          "sha256": "6405f78449ef641d8a56303d89a5ff3ce68ea00922ab57a009331de1dbc623cb",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/rom-windows-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.6.1/rom-windows-legacy.zip"
         },
@@ -1653,7 +1635,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 307951741,
-          "sha256": "7286ce1fa63e89a49803852468eb5afcabe2190acd6067a6abb0b34d2a8a587f",
+          "sha256": "7cc0522cda41840f4943e099778dbf2214364a96d467bfcf719faee8eced628a",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/rom-linux.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.6.1/rom-linux.zip"
         },
@@ -1664,7 +1646,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 132854811,
-          "sha256": "dfeb33aa43d80ba411e02c8507021871ee3afe8e35bf9d4a5c1c293ded5cd1dd",
+          "sha256": "6934333c2857a46f4d98dd0756706629d9567907ba3210d64ef424ce53e9a8eb",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/rom-linux-arm64.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.6.1/rom-linux-arm64.zip"
         },
@@ -1675,7 +1657,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 79521880,
-          "sha256": "b6a3aa9f4e40bce28d4db7abb09218490d079c6f2444394c0e50d03caeb8fa97",
+          "sha256": "b66b399b950ca09ef02f956ee39b753477778e1b6b02494b68147870114cd564",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/rom-linux-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.6.1/rom-linux-legacy.zip"
         },
@@ -1686,7 +1668,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 115524543,
-          "sha256": "2fce73030d564e6f3b8b8b2160b702bd4bb67e56cc043e6071e34580e3957678",
+          "sha256": "faa130d34e85ec2fa1cb1a687abadc6b4b0d47117efe68416ccb15a97f70c862",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/rom-macos.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.6.1/rom-macos.zip"
         }
@@ -1695,7 +1677,6 @@
         "boot_nugget.img",
         "liby1-sdk.zip",
         "logo.bin",
-        "rockbox_sdcard.zip",
         "rom.zip",
         "sha256sums.txt"
       ],
@@ -1718,7 +1699,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 195968646,
-          "sha256": "f374d2c6beb86c46f1db6f7254cbb21cac76d084bf3ec99237392556faa1e8b3",
+          "sha256": "f3880c78d035d3951041afada92d51305cf0e48799387a997573eacca8121318",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rom-windows.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.5/rom-windows.zip"
         },
@@ -1729,7 +1710,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 81061734,
-          "sha256": "c56c54f78d7faa2ea9c67b561bf6858d115983516ece9bcd2306e97966ee438f",
+          "sha256": "c140998ffbbf81f8c52122a14841bc79d6102cb73c0faf7fddacc070ba1ac06c",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rom-windows-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.5/rom-windows-legacy.zip"
         },
@@ -1740,7 +1721,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 307905930,
-          "sha256": "f5d13619ea0e3a47cab5ed2fa0a3bb67df1af1c29d6304e7a6ec78b522678e62",
+          "sha256": "26e80fe2545a4001aaa0fb55678e568eda31e1b3ec1e97f1354d3738ac7da85a",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rom-linux.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.5/rom-linux.zip"
         },
@@ -1751,7 +1732,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 132809000,
-          "sha256": "37b49bd8a1079171a55ec7b7da97ac89c2dbb18fcfb0613548170cb2b3fa5ccb",
+          "sha256": "3ef69489bf245b7ac0081eb30750097fe06ad7f3349b4f5c58769787bc5f21f5",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rom-linux-arm64.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.5/rom-linux-arm64.zip"
         },
@@ -1762,7 +1743,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 79476065,
-          "sha256": "8fe2a94fc86978d034920cafa2a1b71414af4b666a91f9089c66e26e55490dfa",
+          "sha256": "b7c864cde9f2b23fcccb186f8aadd943844299f22bdcf885f7aeb2e307edef79",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rom-linux-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.5/rom-linux-legacy.zip"
         },
@@ -1773,7 +1754,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 115478731,
-          "sha256": "f0df6a3294a75c92a3864d0cf2ad541e17a780c442e9b1a6f1d961b56dd9fa44",
+          "sha256": "51ac7cf996275ddc3dfd4b5af4998a403c38b8fe246cf11c36af078ab8d80cf4",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rom-macos.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.5/rom-macos.zip"
         }
@@ -1782,7 +1763,6 @@
         "boot_nugget.img",
         "liby1-sdk.zip",
         "logo.bin",
-        "rockbox_sdcard.zip",
         "rom.zip",
         "sha256sums.txt"
       ],
@@ -1805,7 +1785,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 195822168,
-          "sha256": "3b75b3674f92cdfdb236b6b91eece07f87c1f4d01072f5ed380a088ad9e30dc5",
+          "sha256": "4d84e7ccabbec9477dc2c5833a095c26aa5f10a649d8c9d253d432827570c578",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-windows.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.4.1/rom-windows.zip"
         },
@@ -1816,7 +1796,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 80915262,
-          "sha256": "27cf6bbbe12ed809dd6e29bb9826716cf1a87a0fad75482d6183ae43b5636690",
+          "sha256": "5bce314821b309c9a352f1d20a8d3e15f8b785d55be9d6ece61fd0dde69f4f0d",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-windows-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.4.1/rom-windows-legacy.zip"
         },
@@ -1827,7 +1807,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 307759452,
-          "sha256": "169012a130f01736b6b5da407a2d8444bade5d578c016c65acd40ac3677957e5",
+          "sha256": "76d409a4bfe9656c6017f27ad4edb5e9474884811cd9e8cc91f121aff7af852c",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-linux.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.4.1/rom-linux.zip"
         },
@@ -1838,7 +1818,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 132662522,
-          "sha256": "6753443f9f707b729ba4bfd244ba633c382899cf1ca7532714f05a8fd48388d4",
+          "sha256": "335ac11abb182eb7164de1cfd91c4516c8b0f3edc199c73a078956b24b6a0404",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-linux-arm64.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.4.1/rom-linux-arm64.zip"
         },
@@ -1849,7 +1829,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 79329591,
-          "sha256": "d8142441b6b2611febd79fd9251b403e41b9055d3293cb520beced072324daa9",
+          "sha256": "d080dfed908dea687f4ae2ef2a52eb848bdce4cefd0bb3b895265908adabbb04",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-linux-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.4.1/rom-linux-legacy.zip"
         },
@@ -1860,7 +1840,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 115332254,
-          "sha256": "64e09b3c84d22ab6c39564bd449bf88d5b391e6534871d26ac3480c0eadcd212",
+          "sha256": "db8c056c148a5230df43524a2fadb7ca54250f2f5e04b34b3ceea5da2c0aa630",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-macos.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.4.1/rom-macos.zip"
         }
@@ -1869,7 +1849,6 @@
         "boot_nugget.img",
         "liby1-sdk.zip",
         "logo.bin",
-        "rockbox_sdcard.zip",
         "rom.zip",
         "sha256sums.txt"
       ],
@@ -1892,7 +1871,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 195823543,
-          "sha256": "58e3caf12fefd636eae551b991ca9498a2afdeb5c10599e28481308c0a2b691b",
+          "sha256": "52894ad6861727ef866b9524d6caf4291a32af119c82dd3417361a67384433b0",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-windows.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.4/rom-windows.zip"
         },
@@ -1903,7 +1882,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 80916631,
-          "sha256": "6c26e2fc2a90db123fb649301da65fbbf9c9b4b2bbf09dd3c922765abf29aef9",
+          "sha256": "59da4552a5da13eed3fb3d8503bcc57865ab69536f9ea2f98234ca049dfe12f3",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-windows-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.4/rom-windows-legacy.zip"
         },
@@ -1914,7 +1893,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 307760827,
-          "sha256": "dba68fa1c20f70c01927c0d9ea97bc29f8fbec2e43483a1073ba3d39e8597ff5",
+          "sha256": "58d7bd0a91c5a6fdf25e4aba0f6a02197d262bcd3a926b03668087dcd26c81fb",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-linux.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.4/rom-linux.zip"
         },
@@ -1925,7 +1904,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 132663897,
-          "sha256": "ccbb04baab8117d06e0a9ca90c40c5abfa4386dbc3ed502644480084e56555bd",
+          "sha256": "fa509436af73a44e7d64df60c39c9f2226bf6a09b47802fe8cbae5461cf47c99",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-linux-arm64.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.4/rom-linux-arm64.zip"
         },
@@ -1936,7 +1915,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 79330962,
-          "sha256": "0592033452b6a0acc546850faf268b8c3371bc7147b06e99dd6aa50f182ec9c9",
+          "sha256": "815fbbe18d419176a459a83dac515a0ca0b4d9d07b6509585ae5959c8ffdf10b",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-linux-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.4/rom-linux-legacy.zip"
         },
@@ -1947,7 +1926,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 115333628,
-          "sha256": "88e2f0ba1fb930d91d4ee1b4a425da0e340a48c29094ac080733f2d5d7fef7a7",
+          "sha256": "3f6afb6c36d3a2ce41e118da961e54a4902c98261bcebde53cdb8894b58784ff",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-macos.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.4/rom-macos.zip"
         }
@@ -1956,7 +1935,6 @@
         "boot_nugget.img",
         "liby1-sdk.zip",
         "logo.bin",
-        "rockbox_sdcard.zip",
         "rom.zip",
         "sha256sums.txt"
       ],
@@ -1979,7 +1957,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 195736508,
-          "sha256": "ba7b9949cbd6f64c3b6e143ef147cbad6d9305194ab583618c530a72b2fe2918",
+          "sha256": "13cf6abfda502fa3760c95d70f4cf21dd7971e9e2eb632cec2899b1363f44521",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom-windows.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.3/rom-windows.zip"
         },
@@ -1990,7 +1968,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 80829596,
-          "sha256": "e0ec47c0aa947551c65ed96db3156c7b2baa25c54650212a58d3810411a4871a",
+          "sha256": "852d549177b7540cb115bf8598a76feaa88ba19e57fc94b92c97cea1e92036f4",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom-windows-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.3/rom-windows-legacy.zip"
         },
@@ -2001,7 +1979,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 307673792,
-          "sha256": "4ee7372ee41e0bbd46837a2ff7bec7299104f7449a5567958f4204e99a9f53bb",
+          "sha256": "2c6ef1915e370506ea8019537d3982d9d409ae01b5c7e340eb99b7e1a83744e3",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom-linux.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.3/rom-linux.zip"
         },
@@ -2012,7 +1990,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 132576862,
-          "sha256": "0e1e284500fefa16218fd60a14706167ae7dfc5e86c6361500077c91867a89fd",
+          "sha256": "0d08d6fd8f11d4780fd2384918458aee625ac9deaf85d67a204886afeb7984cb",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom-linux-arm64.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.3/rom-linux-arm64.zip"
         },
@@ -2023,7 +2001,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 79243927,
-          "sha256": "56918368b4d8edd6343b75853345c5d585271807b8aa0cc5858d50e874d8f4e0",
+          "sha256": "8d6e9948724cc42e5c49accb86914d4f24d84a064275aa1b946979a2e36d9e23",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom-linux-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.3/rom-linux-legacy.zip"
         },
@@ -2034,7 +2012,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 115246603,
-          "sha256": "d090e95223611166c486802ae7ed5b52949169bd8be9c290c7f101464fbd81f6",
+          "sha256": "4ca6b678ec73674336993ce22bc5f80e5cc7ad26141084fa7fa760dc62b6fc8a",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom-macos.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.3/rom-macos.zip"
         }
@@ -2042,7 +2020,6 @@
       "original_assets": [
         "boot_nugget.img",
         "liby1-sdk.zip",
-        "rockbox_sdcard.zip",
         "rom.zip",
         "sha256sums.txt"
       ],
@@ -2065,7 +2042,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 195736383,
-          "sha256": "26011ca1559ef950211c99a0b0370e5806fa3d1a67a687c3a006d52152bba5f9",
+          "sha256": "12e773b3aa3119ea060e2f87a5bb1ac608c0c57c385abf4142f389def8c65b76",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom-windows.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.2/rom-windows.zip"
         },
@@ -2076,7 +2053,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 80829471,
-          "sha256": "a420964bdd1792e76e1de1c593785ad1fae5193c2fddba6de01dba8970f2b0d4",
+          "sha256": "fe1907f216e24f8c7a77a4114f24f3edfaa9819b506c17e6b314cb8c5c1496d6",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom-windows-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.2/rom-windows-legacy.zip"
         },
@@ -2087,7 +2064,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 307673667,
-          "sha256": "ae70fffc1773476e2aae44d4463d0daaf486458b8300c9ceff1dee6fb875ba91",
+          "sha256": "78399cc890b7cfe610de79a9d32f9c76fb09cdc59f3d8be06e1a69ec688f9f65",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom-linux.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.2/rom-linux.zip"
         },
@@ -2098,7 +2075,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 132576737,
-          "sha256": "cab3f9d1b0c21773b009210b4b339384e46c16b47928c1be6e8157aad5184252",
+          "sha256": "b242e423566dd9237df73070c36eface9ec57b14cfd94a06fa84fc0c2589abd6",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom-linux-arm64.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.2/rom-linux-arm64.zip"
         },
@@ -2109,7 +2086,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 79243800,
-          "sha256": "400fe68e11c3e01885cab9d89e458a0a28bc66ca1ce6377ac425ad8f5702c81f",
+          "sha256": "d59ac89c74ff21656a1c0e84aebe71e5749952d5489f936666d8570ebbef6865",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom-linux-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.2/rom-linux-legacy.zip"
         },
@@ -2120,7 +2097,7 @@
           "model": "Y1",
           "type": "Type A",
           "size": 115246479,
-          "sha256": "a39274cc998394a0df8ff285bc93bc872bb9ed710455adea2549b104a8452d7f",
+          "sha256": "97512f3ce33fa456d29c2130eb533a61e6d5b9a4a404274718a5421b7a3cbc6a",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom-macos.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.2/rom-macos.zip"
         }
@@ -2128,7 +2105,6 @@
       "original_assets": [
         "boot_nugget.img",
         "liby1-sdk.zip",
-        "rockbox_sdcard.zip",
         "rom.zip",
         "sha256sums.txt"
       ],
