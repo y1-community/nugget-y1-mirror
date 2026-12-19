@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T13:20:25Z",
+  "generated_at": "2026-12-19T17:47:34Z",
   "source_repo": "norocoral/nugget-y1",
   "source_fallback_repo": "",
   "mirror_repo": "y1-community/nugget-y1-mirror",
@@ -73,7 +73,7 @@
       "source_title": "2.1.8.6",
       "source_url": "https://github.com/norocoral/nugget-y1/releases/tag/2.1.8.6",
       "source_fallback_url": "",
-      "published_at": "2026-12-17T17:02:38Z",
+      "published_at": "2026-12-19T15:46:25Z",
       "prerelease": false,
       "source_notes": "_\ud83c\uddfa\ud83c\uddf8 EN_\r\n### [Welcome to Nugget/Rockbox (240p)!](https://norocoral.github.io/y1/) \r\nVer 2.1.8.6\r\n\r\n> **Report issues at https://github.com/norocoral/nugget-y1/issues**\r\n\r\n---\r\n\r\n**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.5.2...2.1.8.6\r\n\r\n1. Fast charging ON/OFF (Config)\r\n2. Increased fast charging capacity\r\n3. Charge limit (Config)\r\n4. Supporting Bluetooth battery information\r\n5. Kernel OPP & Undervolting\r\n6. Customizable Dynamic CPU Clock Setting (Config)\r\n7. Larger Audio DMA Buffer (Config)\r\n8. Eliminating Remaining Screen-Off Wakeups\r\n9. Support higher and lower brightness by backlight and kernel mods\r\n10. Fix a bug where RTC can time drift\r\n11. Automatically fix FAT issues\r\n\r\n---\r\n\r\n_\ud83c\uddf0\ud83c\uddf7 KR_\r\n### [Nugget/Rockbox(240p)\uc5d0 \uc624\uc2e0 \uac83\uc744 \ud658\uc601\ud569\ub2c8\ub2e4!](https://norocoral.github.io/y1/)\r\nVer 2.1.8.6\r\n\r\n> **\ubb38\uc81c \ubc0f \uc624\ub958 \uc2e0\uace0: https://github.com/norocoral/nugget-y1/issues**\r\n\r\n**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.5.2...2.1.8.6\r\n\r\n1. \uace0\uc18d \ucda9\uc804 \ucf1c\uae30/\ub044\uae30 \uae30\ub2a5 \ucd94\uac00 (\uc124\uc815)\r\n2. \uace0\uc18d \ucda9\uc804 \uc6a9\ub7c9 \uc99d\uac00\r\n3. \ucda9\uc804 \uc81c\ud55c \uae30\ub2a5 \ucd94\uac00 (\uc124\uc815)\r\n4. \ube14\ub8e8\ud22c\uc2a4 \ubc30\ud130\ub9ac \uc815\ubcf4 \uc9c0\uc6d0\r\n5. \ucee4\ub110 OPP \ubc0f \uc5b8\ub354\ubcfc\ud305 \uc9c0\uc6d0\r\n6. CPU \ub3d9\uc801 \ud074\ub7ed \uc124\uc815 \uc0ac\uc6a9\uc790 \uc9c0\uc815 \uae30\ub2a5 \ucd94\uac00 (\uc124\uc815)\r\n7. \uc624\ub514\uc624 DMA \ubc84\ud37c \ud06c\uae30 \uc99d\uac00 (\uc124\uc815)\r\n8. \ud654\uba74\uc774 \uaebc\uc9c4 \uc0c1\ud0dc\uc5d0\uc11c \ubc1c\uc0dd\ud558\ub294 \ubd88\ud544\uc694\ud55c \uae68\uc6b0\uae30 \ud604\uc0c1 \uc81c\uac70\r\n9. \ubc31\ub77c\uc774\ud2b8 \ubc0f \ucee4\ub110 \uc218\uc815\uc73c\ub85c \ub354 \ub192\uc740 \ubc1d\uae30\uc640 \ub354 \ub0ae\uc740 \ubc1d\uae30 \uc9c0\uc6d0\r\n10. RTC \uc2dc\uac04 \uc624\ucc28\uac00 \ubc1c\uc0dd\ud560 \uc218 \uc788\ub294 \ubc84\uadf8 \uc218\uc815\r\n11. FAT \ud30c\uc77c \uc2dc\uc2a4\ud15c \ubb38\uc81c \uc790\ub3d9 \uc218\uc815 \uae30\ub2a5 \ucd94\uac00",
       "assets": [
@@ -83,8 +83,8 @@
           "platform": "windows",
           "model": "Y1",
           "type": "Type A",
-          "size": 195971341,
-          "sha256": "2b1b91a94bda422e98106cfc9c80a945625739b335c219235f2581e2a6208a24",
+          "size": 195972740,
+          "sha256": "a3ea1046d1174309381f0f5aa6a41b250a019b4df5e6635445b6f0643c7beebf",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/rom-windows.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.6/rom-windows.zip"
         },
@@ -94,8 +94,8 @@
           "platform": "windows-legacy",
           "model": "Y1",
           "type": "Type A",
-          "size": 81064435,
-          "sha256": "32eaa70398709971774f650b55aa40d085d8637e36307f5801934d623b4798d1",
+          "size": 81065834,
+          "sha256": "aec9b36cf3a2821b56136f5b7d9b32690c43eb621aa93b8eab33b9d2ae5178df",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/rom-windows-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.6/rom-windows-legacy.zip"
         },
@@ -105,8 +105,8 @@
           "platform": "linux",
           "model": "Y1",
           "type": "Type A",
-          "size": 307908625,
-          "sha256": "d5f7edee255c42200dc6936caea3c16941a49d824e042fea8486b48596a5a043",
+          "size": 307910024,
+          "sha256": "f13ac6b28d116cec6da87075034e193b0ce8fb6831d329c8e4b8c9c1b243bfa2",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/rom-linux.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.6/rom-linux.zip"
         },
@@ -116,8 +116,8 @@
           "platform": "linux-arm64",
           "model": "Y1",
           "type": "Type A",
-          "size": 132811695,
-          "sha256": "66bdafb5f6e1a77e0b91e94358061f00f157771aa532b8b16cc23c8090a4c895",
+          "size": 132813094,
+          "sha256": "3c7105b983f336cb19c3e7834e0a1f19eedc97edd5a5bed7219d2282d6b389e9",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/rom-linux-arm64.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.6/rom-linux-arm64.zip"
         },
@@ -127,8 +127,8 @@
           "platform": "linux-legacy",
           "model": "Y1",
           "type": "Type A",
-          "size": 79478764,
-          "sha256": "21ff5e38329844150d8d18bfa0818fb79b0197e20449a44e1ae3800c3fe398ce",
+          "size": 79480163,
+          "sha256": "d1915f8ee16d5fa680d9820b442471bd459ddfa9000eb4b1d5d8590997bdc647",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/rom-linux-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.6/rom-linux-legacy.zip"
         },
@@ -138,8 +138,8 @@
           "platform": "macos",
           "model": "Y1",
           "type": "Type A",
-          "size": 115481426,
-          "sha256": "df73bcf6907d1e3105b80286b33aba03e707757c5bd402f40ee14d1a335c8e06",
+          "size": 115482825,
+          "sha256": "86670f6c8aa23c59fd7cf2582642cd7d7ba084be0b27bded3b4138d5e3919089",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/rom-macos.zip",
           "fallback_url": "https://github.com/ryan-specter/nugget-y1-mirror/releases/download/2.1.8.6/rom-macos.zip"
         }
@@ -149,7 +149,8 @@
         "liby1-sdk.zip",
         "logo.bin",
         "rockbox_sdcard.zip",
-        "rom.zip"
+        "rom.zip",
+        "sha256sums.txt"
       ],
       "stats_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/stats.txt"
     },
