@@ -19,12 +19,13 @@ video/liby1video.so
 video_cache/
 liby1/build/
 liby1/examples/hello_y1
+liby1/third_party/fdk-aac/lib/.neon_built
+liby1/third_party/fdk-aac/lib/*.la
+liby1/third_party/fdk-aac/lib/pkgconfig/
 tools/ffmpeg
 tools/ffmpeg-armv7l
 
 # Kernel blobs and scatter files
-bt_blobs/
-video/mtk_bionic/
 *.ko
 logo.bin
 *.scatter*.txt
@@ -36,6 +37,8 @@ Thumbs.db
 *.swp
 *.bak
 .cache/
+__pycache__/
+*.pyc
 
 # Local build configuration overrides
 build.conf
