@@ -18,6 +18,8 @@ BUILD_BOOTIMG=1
 BUILD_VIDEO_LIB=1
 BUILD_ROCKBOX=0
 BUILD_MEUI=1
+BUILD_PEAR=1
+BUILD_MYLUNCH=1
 BUILD_CONFIGAPP=1
 BUILD_BROWSER=1
 BUILD_MODULES=1
@@ -95,6 +97,8 @@ Options:
   --only-video                       Build only liby1video.so
   --only-rockbox                     Build only Rockbox (rockbox + rockbox.zip)
   --only-meui                        Build only liby1 + MeUI standalone player
+  --only-pear                        Build only liby1 + Pear (iPod Classic 7G player)
+  --only-mylunch                     Build only liby1 + MyLunch (Innioasis theme player)
   --only-configapp                   Build only liby1 + ConfigApp
   --only-browser                     Build only liby1 + Y1 Web Browser
   --only-modules                     Build only Nugget Modules daemon & built-ins
@@ -104,6 +108,10 @@ Options:
   --no-video                         Skip building liby1video.so
   --no-rockbox                       Skip building/packaging Rockbox
   --no-meui                          Skip building/staging MeUI
+  --with-pear                        Include Pear (pear_pkg.zip)
+  --no-pear                          Skip building/packaging Pear
+  --with-mylunch                     Include MyLunch (mylunch_pkg.zip)
+  --no-mylunch                       Skip building/packaging MyLunch
   --no-configapp                     Skip building/staging ConfigApp
   --no-browser                       Skip building/staging Y1 Web Browser
   --no-modules                       Skip building/staging Nugget Modules
@@ -112,7 +120,7 @@ Options:
   --no-sdk                           Exclude liby1-sdk.zip from dist/
   --no-logo                          Exclude logo.bin from dist/
   --no-sha256                        Skip generating dist/sha256sums.txt
-  --default-player <name>            Set default_player (rockbox, meui, configapp)
+  --default-player <name>            Set default_player (rockbox, meui, pear, mylunch, configapp)
   --custom-app <path>                Bundle custom ARM binary at /.system/app on SD card
   -j, --jobs <N>                     Number of parallel build jobs (0 = auto-detect)
   -h, --help                         Show this help message
@@ -223,8 +231,40 @@ while [[ $# -gt 0 ]]; do
             BUILD_VIDEO_LIB=0
             BUILD_ROCKBOX=0
             BUILD_MEUI=1
+            BUILD_PEAR=0
+            BUILD_MYLUNCH=0
             BUILD_CONFIGAPP=0
             BUILD_BROWSER=0
+            PACKAGE_SDCARD=0
+            shift
+            ;;
+        --only-pear)
+            BUILD_LIBY1=1
+            BUILD_ROOTFS=0
+            BUILD_BOOTIMG=0
+            BUILD_VIDEO_LIB=0
+            BUILD_ROCKBOX=0
+            BUILD_MEUI=0
+            BUILD_PEAR=1
+            BUILD_MYLUNCH=0
+            BUILD_CONFIGAPP=0
+            BUILD_BROWSER=0
+            BUILD_MODULES=0
+            PACKAGE_SDCARD=0
+            shift
+            ;;
+        --only-mylunch)
+            BUILD_LIBY1=1
+            BUILD_ROOTFS=0
+            BUILD_BOOTIMG=0
+            BUILD_VIDEO_LIB=0
+            BUILD_ROCKBOX=0
+            BUILD_MEUI=0
+            BUILD_PEAR=0
+            BUILD_MYLUNCH=1
+            BUILD_CONFIGAPP=0
+            BUILD_BROWSER=0
+            BUILD_MODULES=0
             PACKAGE_SDCARD=0
             shift
             ;;
@@ -296,6 +336,22 @@ while [[ $# -gt 0 ]]; do
             ;;
         --no-meui)
             BUILD_MEUI=0
+            shift
+            ;;
+        --with-pear)
+            BUILD_PEAR=1
+            shift
+            ;;
+        --no-pear)
+            BUILD_PEAR=0
+            shift
+            ;;
+        --with-mylunch)
+            BUILD_MYLUNCH=1
+            shift
+            ;;
+        --no-mylunch)
+            BUILD_MYLUNCH=0
             shift
             ;;
         --no-configapp)
@@ -509,6 +565,8 @@ BUILD_BOOTIMG=$BUILD_BOOTIMG
 BUILD_VIDEO_LIB=$BUILD_VIDEO_LIB
 BUILD_ROCKBOX=$BUILD_ROCKBOX
 BUILD_MEUI=$BUILD_MEUI
+BUILD_PEAR=$BUILD_PEAR
+BUILD_MYLUNCH=$BUILD_MYLUNCH
 BUILD_CONFIGAPP=$BUILD_CONFIGAPP
 BUILD_BROWSER=$BUILD_BROWSER
 BUILD_MODULES=$BUILD_MODULES
@@ -538,7 +596,7 @@ print_dist_summary() {
     echo "=========================================================="
     echo "  Build components:"
     echo "    liby1=$BUILD_LIBY1  rootfs=$BUILD_ROOTFS  bootimg=$BUILD_BOOTIMG  video=$BUILD_VIDEO_LIB"
-    echo "    rockbox=$BUILD_ROCKBOX  meui=$BUILD_MEUI  configapp=$BUILD_CONFIGAPP  browser=$BUILD_BROWSER  modules=$BUILD_MODULES  sdcard=$PACKAGE_SDCARD"
+    echo "    rockbox=$BUILD_ROCKBOX  meui=$BUILD_MEUI  pear=$BUILD_PEAR  mylunch=$BUILD_MYLUNCH  configapp=$BUILD_CONFIGAPP  browser=$BUILD_BROWSER  modules=$BUILD_MODULES  sdcard=$PACKAGE_SDCARD"
     echo "  Other options:"
     echo "    version=${DIST_VERSION:-(prompt)}  iuce_rom_zip=$BUILD_DIST_IUCE  devices=$DIST_DEVICES"
     echo "    include_sdk=$DIST_INCLUDE_SDK  include_logo=$DIST_INCLUDE_LOGO  sha256=$DIST_SHA256"
@@ -571,6 +629,8 @@ configure_dist_interactive() {
     prompt_toggle "Build liby1video.so" BUILD_VIDEO_LIB
     prompt_toggle "Build Rockbox (.rockbox/)" BUILD_ROCKBOX
     prompt_toggle "Build MeUI (.meui/)" BUILD_MEUI
+    prompt_toggle "Build Pear (pear_pkg.zip)" BUILD_PEAR
+    prompt_toggle "Build MyLunch (mylunch_pkg.zip)" BUILD_MYLUNCH
     prompt_toggle "Build ConfigApp (.system/configapp/)" BUILD_CONFIGAPP
     prompt_toggle "Build Y1 Web Browser (WPE WebKit)" BUILD_BROWSER
     prompt_toggle "Build Nugget Modules (nugget-modd & .modules/)" BUILD_MODULES
@@ -637,7 +697,7 @@ if [[ "${BUILD_DIST:-0}" -eq 1 ]]; then
         fi
     fi
 fi
-export DIST_VERSION BUILD_DIST_IUCE DIST_INCLUDE_SDK DIST_INCLUDE_LOGO DIST_SHA256 BUILD_BOOTIMG BUILD_MODULES PACKAGE_SDCARD
+export DIST_VERSION BUILD_DIST_IUCE DIST_INCLUDE_SDK DIST_INCLUDE_LOGO DIST_SHA256 BUILD_BOOTIMG BUILD_MODULES PACKAGE_SDCARD BUILD_PEAR BUILD_MYLUNCH
 
 NUGGET_BUILD_DATE="${NUGGET_BUILD_DATE:-$(date -u '+%Y-%m-%d %H:%M:%S UTC')}"
 NUGGET_GIT_REV="$(git -C "$SCRIPT_DIR" rev-parse --short HEAD 2>/dev/null || echo unknown)"
@@ -1462,6 +1522,42 @@ if [[ "$BUILD_BOOTIMG" -eq 1 ]]; then
     fi
 else
     echo "[6/6] Skipping boot image packaging (BUILD_BOOTIMG=0)."
+fi
+
+# Build & package Pear (pear_pkg.zip) and MyLunch (mylunch_pkg.zip) whenever enabled
+PEAR_DIR="${PEAR_DIR:-$SCRIPT_DIR/../../!Pear}"
+if [[ "${BUILD_PEAR:-0}" -eq 1 && -f "$PEAR_DIR/build.sh" ]]; then
+    echo "[*] Building & packaging Pear ($PEAR_DIR)..."
+    bash "$PEAR_DIR/build.sh"
+    if [[ -f "$PEAR_DIR/build/pear" ]]; then
+        PEAR_STAGE="$(mktemp -d /tmp/pear-stage.XXXXXX)"
+        mkdir -p "$PEAR_STAGE/.pear"
+        cp -f "$PEAR_DIR/build/pear" "$PEAR_STAGE/.pear/pear"
+        chmod +x "$PEAR_STAGE/.pear/pear"
+        [[ -d "$PEAR_DIR/assets" ]] && cp -a "$PEAR_DIR/assets/." "$PEAR_STAGE/.pear/"
+        rm -f "$SCRIPT_DIR/pear_pkg.zip"
+        (cd "$PEAR_STAGE" && zip -q -r "$SCRIPT_DIR/pear_pkg.zip" .pear)
+        rm -rf "$PEAR_STAGE"
+        echo "[+] Packaged: $SCRIPT_DIR/pear_pkg.zip"
+    fi
+fi
+
+MYLUNCH_DIR="${MYLUNCH_DIR:-$SCRIPT_DIR/../../!mylunchport}"
+if [[ "${BUILD_MYLUNCH:-0}" -eq 1 && -f "$MYLUNCH_DIR/build.sh" ]]; then
+    echo "[*] Building & packaging MyLunch ($MYLUNCH_DIR)..."
+    bash "$MYLUNCH_DIR/build.sh"
+    if [[ -f "$MYLUNCH_DIR/build/mylunch" ]]; then
+        ML_STAGE="$(mktemp -d /tmp/mylunch-stage.XXXXXX)"
+        mkdir -p "$ML_STAGE/.mylunch"
+        cp -f "$MYLUNCH_DIR/build/mylunch" "$ML_STAGE/.mylunch/mylunch"
+        chmod +x "$ML_STAGE/.mylunch/mylunch"
+        [[ -d "$MYLUNCH_DIR/assets" ]] && cp -a "$MYLUNCH_DIR/assets/." "$ML_STAGE/.mylunch/"
+        [[ -d "$MYLUNCH_DIR/InnioasisTheme" ]] && cp -a "$MYLUNCH_DIR/InnioasisTheme" "$ML_STAGE/.mylunch/"
+        rm -f "$SCRIPT_DIR/mylunch_pkg.zip"
+        (cd "$ML_STAGE" && zip -q -r "$SCRIPT_DIR/mylunch_pkg.zip" .mylunch)
+        rm -rf "$ML_STAGE"
+        echo "[+] Packaged: $SCRIPT_DIR/mylunch_pkg.zip"
+    fi
 fi
 
 # ---------------------------------------------------------------------------
