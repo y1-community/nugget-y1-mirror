@@ -27,6 +27,8 @@ static const struct home_entry k_home_items[] = {
     { "Voice Recorder",     "음성 녹음",         "mic" },
     { "Audiobooks",         "오디오북",          "headphones" },
     { "Books",              "전자책",            "book-open" },
+    { "Genres",             "장르",              "music" },
+    { "Years",              "연도",              "calendar" },
     { "Settings",           "설정",              "settings" },
 };
 

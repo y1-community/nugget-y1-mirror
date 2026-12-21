@@ -57,7 +57,9 @@ enum screen_id {
     SCR_FM_RADIO,
     SCR_VOICE_REC,
     SCR_BOOKS,
-    SCR_BOOK_READ
+    SCR_BOOK_READ,
+    SCR_GENRES,
+    SCR_YEARS
 };
 
 static int  g_lang = 0;
@@ -1504,6 +1506,29 @@ static void format_mmss(uint32_t ms, char *buf, size_t len)
     snprintf(buf, len, "%u:%02u", sec / 60, sec % 60);
 }
 
+static void open_genre_tracks(const char *genre_name)
+{
+    snprintf(g_filter_title, sizeof(g_filter_title), "%s", genre_name);
+    reset_filter_list();
+    for (int i = 0; i < g_db.track_count; i++) {
+        const char *g = (g_db.tracks[i].genre && g_db.tracks[i].genre[0])
+                            ? g_db.tracks[i].genre
+                            : "Unknown Genre";
+        if (strcasecmp(g, genre_name) == 0) push_filter_index(i);
+    }
+    push_screen(SCR_FILTERED_SONGS);
+}
+
+static void open_year_tracks(uint16_t year, const char *label)
+{
+    snprintf(g_filter_title, sizeof(g_filter_title), "%s", label);
+    reset_filter_list();
+    for (int i = 0; i < g_db.track_count; i++) {
+        if (g_db.tracks[i].year == year) push_filter_index(i);
+    }
+    push_screen(SCR_FILTERED_SONGS);
+}
+
 static void open_audiobooks(void)
 {
     snprintf(g_filter_title, sizeof(g_filter_title), "%s", TR("Audiobooks", "오디오북"));
@@ -1827,32 +1852,16 @@ static void render_usb_screen(void)
                               : TR_ID(STR_USB_STORAGE),
                 "usb", NULL);
 
-    gfx_fill_round_rect(18, 66, UI_W - 36, UI_H - 80, 36, COL_SURFACE);
-    gfx_stroke_round_rect(18, 66, UI_W - 36, UI_H - 80, 36, 2, COL_BORDER_HI);
-
     int badge = 92;
     int bx = (UI_W - badge) / 2;
-    int by = 92;
+    int by = 112;
     gfx_fill_round_rect(bx, by, badge, badge, 30, COL_ACCENT);
     gfx_draw_icon("usb", bx + (badge - 50) / 2, by + (badge - 50) / 2, 50, COL_ACCENT_TEXT);
 
     const char *title = g_use_ipod_db ? TR_ID(STR_IPOD_MODE_CONNECTED)
                                       : TR_ID(STR_USB_MASS_STORAGE);
-    int tw = gfx_text_width(title, 26.0f, UI_FONT_SEMIBOLD);
-    gfx_draw_text((UI_W - tw) / 2, by + badge + 18, title, 26.0f, UI_FONT_SEMIBOLD, COL_TEXT);
-
-    const char *sub = TR_ID(STR_DO_NOT_DISCONNECT_WHILE_SYNCING);
-    int sw = gfx_text_width(sub, 19.0f, UI_FONT_REGULAR);
-    gfx_draw_text((UI_W - sw) / 2, by + badge + 54, sub, 19.0f, UI_FONT_REGULAR, COL_TEXT_DIM);
-
-    const char *hint = TR_ID(STR_PRESS_ANY_BUTTON_FOR_CHARGE_ONLY);
-    int hw = gfx_text_width(hint, 19.5f, UI_FONT_SEMIBOLD);
-    int pw = hw + 36;
-    if (pw > UI_W - 60) pw = UI_W - 60;
-    int px = (UI_W - pw) / 2;
-    int py = UI_H - 68;
-    gfx_fill_round_rect(px, py, pw, 42, 21, COL_SURFACE_HI);
-    gfx_draw_text_ellipsize(px + 18, py + 10, pw - 36, hint, 19.5f, UI_FONT_SEMIBOLD, COL_TEXT);
+    int tw = gfx_text_width(title, 28.0f, UI_FONT_SEMIBOLD);
+    gfx_draw_text((UI_W - tw) / 2, by + badge + 24, title, 28.0f, UI_FONT_SEMIBOLD, COL_TEXT);
 }
 
 /* =========================================================================
@@ -2050,6 +2059,8 @@ static int current_list_count(void)
     if (g_screen == SCR_FAV_RATINGS) return NUM_FAV_RATING_ITEMS;
     if (g_screen == SCR_FILTERED_SONGS) return g_filter_count;
     if (g_screen == SCR_BOOKS) return g_book_count;
+    if (g_screen == SCR_GENRES) return g_genre_count;
+    if (g_screen == SCR_YEARS) return g_year_count;
     if (g_screen == SCR_QUEUE) {
         struct player_status st;
         player_get_status(&st);
@@ -2080,6 +2091,8 @@ static void render_list_screen(const struct player_status *st, int ox)
     else if (g_screen == SCR_VIDEOS) { hdr = TR_ID(STR_VIDEOS); ico = "film"; }
     else if (g_screen == SCR_FILTERED_SONGS) { hdr = g_filter_title; ico = "music"; }
     else if (g_screen == SCR_BOOKS) { hdr = TR("Books", "전자책"); ico = "book-open"; }
+    else if (g_screen == SCR_GENRES) { hdr = TR("Genres", "장르"); ico = "music"; }
+    else if (g_screen == SCR_YEARS) { hdr = TR("Years", "연도"); ico = "calendar"; }
     else if (g_screen == SCR_QUEUE) { hdr = TR_ID(STR_QUEUE); ico = "list-ordered"; }
     else if (g_screen == SCR_SETTINGS) { hdr = TR_ID(STR_SETTINGS); ico = "settings"; }
     else if (g_screen == SCR_ADVANCED_SETTINGS) { hdr = TR_ID(STR_ADVANCED); ico = "sliders"; }
@@ -2158,7 +2171,8 @@ static void render_list_screen(const struct player_status *st, int ox)
                               is_cur ? COL_SUCCESS : COL_TEXT_DIM);
                 text_x = x + 52;
             } else {
-                const struct art_bitmap *art = album_art_get_for_track(tr);
+                bool scrolling_fast = fabsf(g_list_scroll_anim - (float)g_list_scroll) > 2.5f;
+                const struct art_bitmap *art = scrolling_fast ? NULL : album_art_get_for_track(tr);
                 if (art) {
                     gfx_blit_rgb565_squircle(x + 11, y + 11, 46, 46, 12, art->rgb565, art->w, art->h);
                 } else {
@@ -2190,7 +2204,8 @@ static void render_list_screen(const struct player_status *st, int ox)
             if ((g_screen == SCR_ALBUMS || g_screen == SCR_ARTIST_ALBUMS) &&
                 g->first_track_idx >= 0 && g->first_track_idx < g_db.track_count) {
                 const struct ipod_track *ft = &g_db.tracks[g->first_track_idx];
-                const struct art_bitmap *art = album_art_get_for_track(ft);
+                bool scrolling_fast = fabsf(g_list_scroll_anim - (float)g_list_scroll) > 2.5f;
+                const struct art_bitmap *art = scrolling_fast ? NULL : album_art_get_for_track(ft);
                 if (art) {
                     gfx_blit_rgb565_squircle(x + 11, y + 11, 46, 46, 12, art->rgb565, art->w, art->h);
                 } else {
@@ -2229,6 +2244,20 @@ static void render_list_screen(const struct player_status *st, int ox)
             gfx_draw_icon("book-open", x + 12, y + 10, 24, fg);
             gfx_set_marquee_active(sel);
             gfx_draw_text_ellipsize(x + 44, y + 10, w - 64, g_books[idx].name,
+                                    21.0f, sel ? UI_FONT_SEMIBOLD : UI_FONT_REGULAR, fg);
+            gfx_set_marquee_active(false);
+        } else if (g_screen == SCR_GENRES) {
+            uint32_t fg = sel ? COL_SEL_TEXT : COL_TEXT;
+            gfx_draw_icon("music", x + 12, y + 10, 24, fg);
+            gfx_set_marquee_active(sel);
+            gfx_draw_text_ellipsize(x + 44, y + 10, w - 64, g_genres[idx].name,
+                                    21.0f, sel ? UI_FONT_SEMIBOLD : UI_FONT_REGULAR, fg);
+            gfx_set_marquee_active(false);
+        } else if (g_screen == SCR_YEARS) {
+            uint32_t fg = sel ? COL_SEL_TEXT : COL_TEXT;
+            gfx_draw_icon("calendar", x + 12, y + 10, 24, fg);
+            gfx_set_marquee_active(sel);
+            gfx_draw_text_ellipsize(x + 44, y + 10, w - 64, g_years[idx].label,
                                     21.0f, sel ? UI_FONT_SEMIBOLD : UI_FONT_REGULAR, fg);
             gfx_set_marquee_active(false);
         } else if (g_screen == SCR_VIDEOS) {
@@ -4037,7 +4066,15 @@ static void handle_short_select(const struct player_status *st)
             book_scan();
             push_screen(SCR_BOOKS);
         }
-        else if (g_home_sel == 16) push_screen(SCR_SETTINGS);
+        else if (g_home_sel == 16) {
+            genres_rebuild(&g_db);
+            push_screen(SCR_GENRES);
+        }
+        else if (g_home_sel == 17) {
+            years_rebuild(&g_db);
+            push_screen(SCR_YEARS);
+        }
+        else if (g_home_sel == 18) push_screen(SCR_SETTINGS);
         return;
     }
 
@@ -4109,6 +4146,12 @@ static void handle_short_select(const struct player_status *st)
     } else if (g_screen == SCR_BOOKS) {
         if (book_open(g_list_sel, 42))
             push_screen(SCR_BOOK_READ);
+    } else if (g_screen == SCR_GENRES) {
+        if (g_list_sel >= 0 && g_list_sel < g_genre_count)
+            open_genre_tracks(g_genres[g_list_sel].name);
+    } else if (g_screen == SCR_YEARS) {
+        if (g_list_sel >= 0 && g_list_sel < g_year_count)
+            open_year_tracks(g_years[g_list_sel].year, g_years[g_list_sel].label);
     } else if (g_screen == SCR_QUEUE) {
         if (y1_bt_is_receiver_mode()) y1_bt_set_receiver_mode(false);
         player_jump_queue_pos(g_list_sel);
